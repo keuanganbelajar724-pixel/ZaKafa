@@ -1,0 +1,54 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 512 512" fill="none">
+  <defs>
+    <linearGradient id="bgGrad" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#059669" />
+      <stop offset="50%" stop-color="#047857" />
+      <stop offset="100%" stop-color="#064e3b" />
+    </linearGradient>
+    <linearGradient id="goldGrad" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#fde68a" />
+      <stop offset="50%" stop-color="#f59e0b" />
+      <stop offset="100%" stop-color="#d97706" />
+    </linearGradient>
+    <linearGradient id="glowGrad" x1="0%" y1="0%" x2="0%" y2="100%">
+      <stop offset="0%" stop-color="#ffffff" stop-opacity="0.3" />
+      <stop offset="100%" stop-color="#ffffff" stop-opacity="0" />
+    </linearGradient>
+    <filter id="shadow" x="-10%" y="-10%" width="120%" height="120%">
+      <feDropShadow dx="0" dy="8" stdDeviation="12" flood-color="#000000" flood-opacity="0.25" />
+    </filter>
+  </defs>
+
+  <!-- Background Base with Rounded Squircle -->
+  <rect width="512" height="512" rx="128" fill="url(#bgGrad)" />
+  
+  <!-- Subtle Highlight Gloss -->
+  <rect width="512" height="256" rx="128" fill="url(#glowGrad)" />
+
+  <!-- Outer Islamic 8-Point Star Geometric Ring (Subtle) -->
+  <g opacity="0.15" stroke="#ffffff" stroke-width="4" fill="none">
+    <rect x="136" y="136" width="240" height="240" rx="24" />
+    <rect x="136" y="136" width="240" height="240" rx="24" transform="rotate(45 256 256)" />
+  </g>
+
+  <!-- Main Emblem Group with Shadow -->
+  <g filter="url(#shadow)">
+    <!-- Stylized Mosque Dome / Mihrab Silhouette -->
+    <path d="M 256 90 C 248 115 220 145 185 175 C 150 205 140 240 140 280 C 140 345 192 398 256 398 C 320 398 372 345 372 280 C 372 240 362 205 327 175 C 292 145 264 115 256 90 Z" fill="#ffffff" fill-opacity="0.95" />
+
+    <!-- Gold Crescent & Spark / Coin inside Dome -->
+    <!-- Gold Coin with Zakat Character / Symbol -->
+    <circle cx="256" cy="275" r="62" fill="url(#goldGrad)" />
+    <circle cx="256" cy="275" r="52" fill="none" stroke="#ffffff" stroke-opacity="0.6" stroke-width="3" stroke-dasharray="6 4" />
+    
+    <!-- Arabic / Stylized Z (Zakat) / Bloom inside Coin -->
+    <path d="M 235 252 H 277 L 243 294 H 280" stroke="#ffffff" stroke-width="7" stroke-linecap="round" stroke-linejoin="round" fill="none" />
+    
+    <!-- Crescent Moon atop Mosque Dome -->
+    <path d="M 256 75 C 263 75 270 78 274 84 C 267 86 261 92 261 99 C 261 106 267 112 274 114 C 270 120 263 123 256 123 C 243 123 232 112 232 99 C 232 86 243 75 256 75 Z" fill="url(#goldGrad)" />
+
+    <!-- Sprouting Wealth / Charity Leaves at Bottom -->
+    <path d="M 256 370 C 230 350 200 375 200 395 C 225 400 250 385 256 370 Z" fill="url(#goldGrad)" opacity="0.9" />
+    <path d="M 256 370 C 282 350 312 375 312 395 C 287 400 262 385 256 370 Z" fill="url(#goldGrad)" opacity="0.9" />
+  </g>
+</svg>

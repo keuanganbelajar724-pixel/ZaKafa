@@ -1,0 +1,6 @@
+{
+  "name": "ZakatPro",
+  "description": "Kalkulator Zakat lengkap & Panduan Fiqih Syariah oleh Sahabat Kafa",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
